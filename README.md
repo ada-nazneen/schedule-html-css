@@ -1,7 +1,7 @@
 
 # Introduction
 12/4/26
-Hello! This is kind of gonna be used as an update log for the project. Today we got placed into groups and currently have a group of Nuha, Ada, Saanvi, Linea, [person1], and [person2] (pls forgive me, names are not my strong suit). Rn, the main priority is to get everyone on Github and able to read this README. 
+Hello! This is kind of gonna be used as an update log for the project. Today we got placed into groups and currently have a group of Nuha, Ada, Saanvi, Linnea, [person1], and [person2] (pls forgive me, names are not my strong suit). Rn, the main priority is to get everyone on Github and able to read this README. 
 
 # README Edit Rules
 12/4/26
