@@ -21,4 +21,7 @@ The main coding platform we will be using for this project is Visual Studio Code
 Most of our planning and part assigning will be (or more accurately, SHOULD BE), done in-person. If you have coding questions, feel free to msg Ada, Saanvi, or Nuha. Most likely we will have two people working on the introduction page (to get the bearings of html/css/Js) and the rest working on the schedule for the site. We will allocate tasks and use the weird project planning thing so keep an eye on that and make sure to do your work. 
 
 12/6/26
-We have Linnea and Anastasia working on the navbar. We have Ahdia working on the mainpage (Hopefully either Alana or Abigail can help her with this). Rn I am working on the project vision board (link: https://docs.google.com/presentation/d/1wIhsk7T8NxzHs053izTBcjXwsw0vTECH3gqUS36bajM/edit?slide=id.p#slide=id.p)
+We have Linnea and Anastasia working on the navbar. We have Ahdia working on the mainpage (Hopefully either Alana or Olivia can help her with this). Rn I am working on the project vision board (link: https://docs.google.com/presentation/d/1wIhsk7T8NxzHs053izTBcjXwsw0vTECH3gqUS36bajM/edit?slide=id.p#slide=id.p)
+
+12/11/26 (mainpage planning)
+Alana will take the words on the page. Ahdia will do buttons and Olivia will do pictures. Don't forget CSS! Final mainpage anticipated January 8th. 
